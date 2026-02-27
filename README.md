@@ -61,4 +61,4 @@ regions and categories.
 
 ## 👤 Author
 **Aryaman Vishnoi **  
-[LinkedIn]((https://www.linkedin.com/in/aryamanvishnoi-data/))
+[LinkedIn](https://www.linkedin.com/in/aryamanvishnoi-data/)
